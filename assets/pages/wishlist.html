@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grabit Header with Mega Dropdown</title>
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/wishlist.css">
+    <link rel="icon"
+        href="https://public-assets.envato-static.com/assets/icons/favicons/apple-touch-icon-precomposed-c581101b4f39d1ba1c4a5e45edb6b3418847c5c387b376930c6a9922071c8148.png">
+    <script defer src="../../assets/js/wishlist.js"></script>
+</head>
+
+<body>
+
+    <!--!-----------------------------Header------------------------------->
+    <header>
+        <div class="container1">
+            <!--!-----------------------------First Header------------------------------->
+            <div class="top-header">
+
+                <!----------Whatsapp and phone icon---------->
+                <div class="top-left">
+                    <span><i class="fa-solid fa-phone"></i> +91 987 654 3210</span>
+                    <span><i class="fa-brands fa-whatsapp"></i> +91 987 654 3210</span>
+                </div>
+
+                <!----------Top-center text---------->
+                <div class="top-center">
+                    World's Fastest Online Shopping Destination
+                </div>
+
+                <!----------Top-right contact---------->
+                <div class="top-right">
+                    <nav>
+                        <ul>
+                            <li><a class="dropdown" href="#">Help?</a></li>
+                            <li><a class="dropdown" href="#">Track Order?</a></li>
+                            <li class="language-currency-menu">
+                                <span class="dropdownn" id="dropdownBtn1">
+                                    English
+                                    <i class="fa-solid fa-angle-down"></i>
+                                </span>
+                                <div class="language-currency-btn hidden" id="dropdownList1">
+                                    <span>English</span><br>
+                                    <span>Italiano</span>
+                                </div>
+                            </li>
+                            <li class="language-currency-menu">
+                                <span class="dropdownn" id="dropdownBtn2">
+                                    Dollar
+                                    <i class="fa-solid fa-angle-down"></i>
+                                </span>
+                                <div class="language-currency-btn hidden" id="dropdownList2">
+                                    <span>USD $</span><br>
+                                    <span>EUR €</span>
+                                </div>
+                            </li>
+
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <!--!-----------------------------Second Header------------------------------->
+
+            <div class="middle-header">
+
+                <!----------Grabit logo---------->
+                <div class="logo">
+                    <img src="../../assets/images/logo.png" alt="Grabit Logo">
+                </div>
+
+                <!----------Search---------->
+                <div class="search-box">
+                    <input type="text" placeholder="Search Products...">
+                    <button><i class="fa-solid search-product fa-magnifying-glass"></i></button>
+                </div>
+
+                <div class="header-icons">
+                    <!-- Account -->
+                    <div class="icon-block">
+                        <div class="top">
+                            <i class="fa-regular fa-user"></i>
+                            <span class="title">Account</span>
+                        </div>
+                        <span class="sub">LOGIN</span>
+                    </div>
+
+                    <!-- Wishlist -->
+                    <div class="icon-block">
+                        <div class="top">
+                            <i class="fa-regular fa-heart"></i>
+                            <span class="title">Wishlist</span>
+                        </div>
+                        <span class="sub"><strong>3</strong>-ITEMS</span>
+                    </div>
+
+                    <!-- Cart -->
+                    <div class="icon-block">
+                        <div class="top">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                            <span class="title">Cart</span>
+                        </div>
+                        <span class="sub"><strong>3</strong>-ITEMS</span>
+                    </div>
+                </div>
+
+            </div>
+            <!--!-----------------------------Thirt Header------------------------------->
+            <div class="menu-box">
+
+                <!----------All categories button---------->
+                <div class="all-categories">
+                    <button><i class="fa-solid fa-border-all"></i> All Categories <i
+                            class="fa-solid fa-angle-down"></i></button>
+
+                    <div class="categories-dropdown">
+
+                        <!----------All categories menu---------->
+                        <ul class="eat-categories">
+                            <li>
+                                <button class="tab-btn tab-active-btn" href="#"><i class="fa-solid fa-bread-slice"></i>
+                                    Dairy &
+                                    Bakery</button>
+                            </li>
+                            <li>
+                                <button class="tab-btn" href="#"><i class="fa-solid fa-apple-whole"></i> Fruits &
+                                    Vegetable</button>
+                            </li>
+                            <li>
+                                <button class="tab-btn" href="#"><i class="fa-solid fa-pepper-hot"></i> Snack &
+                                    Spice</button>
+                            </li>
+                            <li>
+                                <button class="tab-btn" href="#"><i class="fa-solid fa-wine-bottle"></i> Juice &
+                                    Drinks</button>
+                            </li>
+                        </ul>
+
+                        <div class="categories-mega column-active">
+
+                            <!----------Dairy Bakery Categories---------->
+                            <div class="column">
+                                <h4>Dairy</h4>
+                                <ul>
+                                    <li><a href="#">Cauliflower</a></li>
+                                    <li><a href="#">Bell Peppers</a></li>
+                                    <li><a href="#">Broccoli</a></li>
+                                    <li><a href="#">Cabbage</a></li>
+                                    <li><a href="#">Tomato</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="column">
+
+                                <h4>Bakery</h4>
+                                <ul>
+                                    <li><a href="#">Cake And Pastry</a></li>
+                                    <li><a href="#">Rusk Toast</a></li>
+                                    <li><a href="#">Bread & Buns</a></li>
+                                    <li><a href="#">Chocolate Brownie</a></li>
+                                    <li><a href="#">Cream Roll</a></li>
+                                </ul>
+
+                            </div>
+                        </div>
+
+                        <div class="categories-mega">
+
+                            <!----------Fruit Vegetable Categories---------->
+
+                            <div class="column">
+                                <h4>Fruit</h4>
+                                <ul>
+                                    <li><a href="#">Cauliflower</a></li>
+                                    <li><a href="#">Bell Peppers</a></li>
+                                    <li><a href="#">Broccoli</a></li>
+                                    <li><a href="#">Cabbage</a></li>
+                                    <li><a href="#">Tomato</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="column">
+
+                                <h4>Vegetable</h4>
+                                <ul>
+                                    <li><a href="#">Cauliflower</a></li>
+                                    <li><a href="#">Bell Peppers</a></li>
+                                    <li><a href="#">Broccoli</a></li>
+                                    <li><a href="#">Cabbage</a></li>
+                                    <li><a href="#">Tomato</a></li>
+                                </ul>
+
+                            </div>
+                        </div>
+
+                        <div class="categories-mega">
+
+                            <!----------Snack Spice Categories---------->
+                            <div class="column">
+                                <h4>Snack</h4>
+                                <ul>
+                                    <li><a href="#">French Fries</a></li>
+                                    <li><a href="#">Potato Chips</a></li>
+                                    <li><a href="#">Biscuits & Cookies</a></li>
+                                    <li><a href="#">Popcorn</a></li>
+                                    <li><a href="#">Rice Cakes</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="column">
+
+                                <h4>Spice</h4>
+                                <ul>
+                                    <li><a href="#">Cinnamon Powder</a></li>
+                                    <li><a href="#">Cumin Powder</a></li>
+                                    <li><a href="#">Fenugreek Powder</a></li>
+                                    <li><a href="#">Pepper Powder</a></li>
+                                    <li><a href="#">Long Pepper</a></li>
+                                </ul>
+
+                            </div>
+                        </div>
+
+                        <div class="categories-mega">
+
+                            <!----------Juice Drinks Categories---------->
+                            <div class="column">
+                                <h4>Juice</h4>
+                                <ul>
+                                    <li><a href="#">Manago Juice</a></li>
+                                    <li><a href="#">Coconut Water</a></li>
+                                    <li><a href="#">Tetra Pack</a></li>
+                                    <li><a href="#">Apple Juices</a></li>
+                                    <li><a href="#">Lychee Juice</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="column">
+
+                                <h4>Soft Drink</h4>
+                                <ul>
+                                    <li><a href="#">Breizh Cola</a></li>
+                                    <li><a href="#">Green Cola</a></li>
+                                    <li><a href="#">Jolt Cola</a></li>
+                                    <li><a href="#">Mecca Cola</a></li>
+                                </ul>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <nav>
+
+                    <!----------Main menu---------->
+                    <ul class="conatiner-ul">
+
+                        <li class="has-dropdown">
+                            <a href="">Home <i class="fa-solid dropdown-btn fa-angle-down"></i></a>
+
+                            <div class="dropdown-menu">
+                                <ul>
+                                    <li><a href="#">Grocery</a></li>
+                                    <li><a href="#">Fashion</a></li>
+                                    <li><a href="#">Fashion 2</a></li>
+                                </ul>
+                            </div>
+
+                        </li>
+                        <li class="has-megamenu">
+                            <a href="#">Categories <i class="fa-solid dropdown-btn fa-angle-down"></i></a>
+
+                            <div class="mega-menu">
+
+                                <div class="mega-column">
+                                    <h4>Classic</h4>
+                                    <ul>
+                                        <li><a href="#">Left Sidebar 3 Column</a></li>
+                                        <li><a href="#">Left Sidebar 4 Column</a></li>
+                                        <li><a href="#">Right Sidebar 3 Column</a></li>
+                                        <li><a href="#">Right Sidebar 4 Column</a></li>
+                                        <li><a href="#">Full Width 4 Column</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="mega-column">
+                                    <h4>Banner</h4>
+                                    <ul>
+                                        <li><a href="#">Left Sidebar 3 Column</a></li>
+                                        <li><a href="#">Left Sidebar 4 Column</a></li>
+                                        <li><a href="#">Right Sidebar 3 Column</a></li>
+                                        <li><a href="#">Right Sidebar 4 Column</a></li>
+                                        <li><a href="#">Full Width 4 Column</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="mega-column">
+                                    <h4>Columns</h4>
+                                    <ul>
+                                        <li><a href="#">3 Column Full Width</a></li>
+                                        <li><a href="#">4 Column Full Width</a></li>
+                                        <li><a href="#">5 Column Full Width</a></li>
+                                        <li><a href="#">6 Column Full Width</a></li>
+                                        <li><a href="#">Banner 3 Column</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="mega-column">
+                                    <h4>List</h4>
+                                    <ul>
+                                        <li><a href="#">Shop Left Sidebar</a></li>
+                                        <li><a href="#">Shop Right Sidebar</a></li>
+                                        <li><a href="#">Banner Left Sidebar</a></li>
+                                        <li><a href="#">Banner Right Sidebar</a></li>
+                                        <li><a href="#">Full Width 2 Column</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="has-dropdown">
+                            <a href="">Products<i class="fa-solid dropdown-btn fa-angle-down"></i></a>
+                            <div class="dropdown-menu">
+                                <ul>
+                                    <li class="li-dropdown">
+                                        <a href="#">Product Page <i class="fa-solid angle-menu fa-angle-right"></i></a>
+                                        <div class="dropdown-product">
+                                            <ul>
+                                                <li><a href="">Product Left Sidebar</a></li>
+                                                <li><a href="">Product Right Sidebar</a></li>
+                                            </ul>
+                                        </div>
+                                    </li>
+                                    <li class="li-dropdown">
+                                        <a href="#">Product According <i
+                                                class="fa-solid angle-menu fa-angle-right"></i></a>
+                                        <div class="dropdown-product">
+                                            <ul>
+                                                <li><a href="">Left Sidebar</a></li>
+                                                <li><a href="">Right Sidebar</a></li>
+                                            </ul>
+                                        </div>
+                                    </li>
+                                    <li><a href="#">Product Full With</a></li>
+                                    <li><a href="#">Accordion Full With</a></li>
+
+                                </ul>
+                            </div>
+
+                        </li>
+
+                        <li class="has-dropdown">
+                            <a href="">Blog<i class="fa-solid dropdown-btn fa-angle-down"></i></a>
+                            <div class="dropdown-menu">
+                                <ul>
+                                    <li><a href="#">Left Sidebar</a></li>
+                                    <li><a href="#">Right Sidebar</a></li>
+                                    <li><a href="#">Full With</a></li>
+                                    <li><a href="#">Detail Left Sidebar</a></li>
+                                    <li><a href="#">Detail Right Sidebar</a></li>
+                                    <li><a href="#">Detail Full With</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="has-dropdown">
+                            <a href="">Pages<i class="fa-solid dropdown-btn fa-angle-down"></i></a>
+                            <div class="dropdown-menu">
+                                <ul>
+                                    <li><a href="#">About Us</a></li>
+                                    <li><a href="#">Contact Us</a></li>
+                                    <li><a href="#">Card</a></li>
+                                    <li><a href="#">Checkout</a></li>
+                                    <li><a href="#">Orders</a></li>
+                                    <li><a href="#">Compare</a></li>
+                                    <li><a href="#">FAQ</a></li>
+                                    <li><a href="#">Login</a></li>
+                                </ul>
+                            </div>
+
+                        </li>
+                        <li><a href="">Offers</a></li>
+                    </ul>
+                </nav>
+                <div class="location">
+
+                    <!----------Location button---------->
+                    <button><i class="fa-solid fa-location-dot"></i> New York <i
+                            class="fa-solid fa-angle-down"></i></button>
+                    <div class="location-menu">
+                        <ul class="usa-city">
+                            <li>
+                                <a href=""><i class="fa-solid fa-location-crosshairs"></i>Current Location</a>
+                            </li>
+                            <li>
+                                <a href=""><i class="fa-solid fa-location-crosshairs"></i>Los Angeles</a>
+                            </li>
+                            <li>
+                                <a href=""><i class="fa-solid fa-location-crosshairs"></i>Chicago</a>
+                            </li>
+                            <li>
+                                <a href=""><i class="fa-solid fa-location-crosshairs"></i>Houston</a>
+                            </li>
+                            <li>
+                                <a href=""><i class="fa-solid fa-location-crosshairs"></i>Phoenix</a>
+                            </li>
+                            <li>
+                                <a href=""><i class="fa-solid fa-location-crosshairs"></i>San Diego</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+
+        <section>
+            <div class="title2">
+                <h2>Product <span>Wishlist</span></h2>
+                <p>Your product wish is our first priority.</p>
+
+            </div>
+        </section>
+        <section>
+            <div class="product-grid">
+
+            </div>
+        </section>
+        <!-- <section class="wishlist-section">
+            <div class="wishlist-box">
+                <div class="wishlist-header">
+                    <h3>WISHLIST</h3>
+                    <button class="shop-btn">Shop Now</button>
+                </div>
+
+                <table class="wishlist-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Image</th>
+                            <th>Name</th>
+                            <th>Date</th>
+                            <th>Price</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>
+                                <img src="../../assets/images/6_1.jpg" alt="product">
+                            </td>
+                            <td>Mixed Nuts Berries Pack</td>
+                            <td>03/09/2025</td>
+                            <td>$45</td>
+                            <td class="available">Available</td>
+                            <td class="actions">
+                                <button class="action-btn green"><i class="fa-solid fa-basket-shopping"></i></button>
+                                <button class="action-btn dark"><i class="fa-solid fa-xmark"></i></button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section> -->
+
+        <section class="deal-of-the-day">
+            <div class="deal-header">
+                <div class="deal-title wishlist-text-center" data-aos="fade-up" data-aos-duration="1800">
+                    <h2><strong>New <span class="highlight"> Arrivals</span></strong></h2>
+                    <p>Shop online for new arrivals and get free shippping!</p>
+                </div>
+
+            </div>
+
+            <div class="product-grid1" data-aos="fade-up" data-aos-duration="3000">
+
+                <!----------Product-card---------->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="../../assets/images/6_1.jpg" alt="">
+                        <span class="badge sale">SALE</span>
+
+                        <div class="hover-icons">
+                            <button class="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                            <button class="Quick View"><i class="fa-regular fa-eye"></i></button>
+                            <button class="Compare"><i class="fa-solid fa-code-compare"></i></button>
+                            <button class="Quick View"><i class="fa-solid fa-basket-shopping"></i></button>
+                        </div>
+
+                    </div>
+                    <div class="product-info">
+
+                        <span class="category">Dried Fruits</span>
+                        <h4 class="name">Mixed Nuts Berries Pack</h4>
+
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+
+                        <div class="price">
+                            <span class="current">$45.00</span>
+                            <span class="old">$56.00</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+
+                    <div class="product-image">
+                        <img src="../../assets/images/3_1.jpg" alt="">
+                        <span class="badge sale">SALE</span>
+
+                        <div class="hover-icons">
+                            <button class="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                            <button class="Quick View"><i class="fa-regular fa-eye"></i></button>
+                            <button class="Compare"><i class="fa-solid fa-code-compare"></i></button>
+                            <button class="Quick View"><i class="fa-solid fa-basket-shopping"></i></button>
+                        </div>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="category">Cookies</span>
+                        <h4 class="name">Multi Grain Combo Cookies</h4>
+
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+
+                        <div class="price">
+                            <span class="current">$25.00</span>
+                            <span class="old">$30.00</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+
+                    <div class="product-image">
+                        <img src="../../assets/images/9_1.jpg" alt="">
+
+                        <div class="hover-icons">
+                            <button class="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                            <button class="Quick View"><i class="fa-regular fa-eye"></i></button>
+                            <button class="Compare"><i class="fa-solid fa-code-compare"></i></button>
+                            <button class="Quick View"><i class="fa-solid fa-basket-shopping"></i></button>
+                        </div>
+
+                    </div>
+
+                    <div class="product-info">
+                        <span class="category">Foods</span>
+                        <h4 class="name">Fresh Mango Juice Pack</h4>
+
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+
+                        <div class="price">
+                            <span class="current">$46.00</span>
+                            <span class="old">$65.00</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+
+                    <div class="product-image">
+                        <img src="../../assets/images/2_1.jpg" alt="">
+                        <span class="badge sale">SALE</span>
+
+                        <div class="hover-icons">
+                            <button class="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                            <button class="Quick View"><i class="fa-regular fa-eye"></i></button>
+                            <button class="Compare"><i class="fa-solid fa-code-compare"></i></button>
+                            <button class="Quick View"><i class="fa-solid fa-basket-shopping"></i></button>
+                        </div>
+
+                    </div>
+
+                    <div class="product-info">
+                        <span class="category">Dried Fruits</span>
+                        <h4 class="name">Dates Value Fresh Pouch</h4>
+
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+
+                        <div class="price">
+                            <span class="current">$78.00</span>
+                            <span class="old">$85.00</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+
+                    <div class="product-image">
+                        <img src="../../assets/images/1_1.jpg" alt="">
+                        <span class="badge new">NEW</span>
+
+                        <div class="hover-icons">
+                            <button class="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                            <button class="Quick View"><i class="fa-regular fa-eye"></i></button>
+                            <button class="Compare"><i class="fa-solid fa-code-compare"></i></button>
+                            <button class="Quick View"><i class="fa-solid fa-basket-shopping"></i></button>
+                        </div>
+
+                    </div>
+
+                    <div class="product-info">
+                        <span class="category">Foods</span>
+                        <h4 class="name">Stick Fiber Masala Magic</h4>
+
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+
+                        <div class="price">
+                            <span class="current">$45.00</span>
+                            <span class="old">$50.00</span>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top container-footer">
+            <div class="footer-col footer-about">
+                <div class="footer-grabit">
+                    <img src="https://grabit-react-next.maraviyainfotech.com/assets/img/logo/logo.png" alt="Logo">
+                </div>
+                <p class="footer-text">
+                    Grabit is the biggest market of grocery products. Get your daily needs from our store.
+                </p>
+                <div class="footer-apps">
+                    <a href="#"><img src="https://grabit-react-next.maraviyainfotech.com/assets/img/app/android.png"
+                            alt="Google Play"></a>
+                    <a href="#"><img src="https://grabit-react-next.maraviyainfotech.com/assets/img/app/apple.png"
+                            alt="App Store"></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Category</h4>
+                <ul>
+                    <li><a href="#">Dried Fruit</a></li>
+                    <li><a href="#">Cookies</a></li>
+                    <li><a href="#">Foods</a></li>
+                    <li><a href="#">Fresh Fruit</a></li>
+                    <li><a href="#">Tuber Root</a></li>
+                    <li><a href="#">Vegetables</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Company</h4>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Delivery</a></li>
+                    <li><a href="#">Legal Notice</a></li>
+                    <li><a href="#">Terms & conditions</a></li>
+                    <li><a href="#">Secure payment</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Account</h4>
+                <ul>
+                    <li><a href="#">Sign In</a></li>
+                    <li><a href="#">View Cart</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Become a Vendor</a></li>
+                    <li><a href="#">Affiliate Program</a></li>
+                    <li><a href="#">Payments</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Contact</h4>
+                <ul class="footer-contact">
+                    <li><i class="fa-solid fa-location-dot"></i>2548 Broaddus Maple Court,<br> Madisonville KY 4783,
+                        USA.</li>
+                    <li><i class="fa-brands fa-whatsapp"></i>+00 9876543210</li>
+                    <li><i class="fa-regular fa-envelope"></i>example@email.com</li>
+                </ul>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-flex">
+                <p>Copyright © <span>Grabit</span> all rights reserved. Powered by <a href="#">Grabit</a>.</p>
+                <div class="footer-payments">
+                    <img src="https://grabit-react-next.maraviyainfotech.com/assets/img/hero-bg/payment.png"
+                        alt="Payments">
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true
+        });
+    </script>
+</body>
+
+</html>
